@@ -1,4 +1,4 @@
-&nbsp;&nbsp;&nbsp;&nbsp; This section curates a list of projects, laboratories, study groups .etc that the contributors deem inspiring to our project.
+This section curates a list of projects, laboratories, study groups .etc that the contributors deem inspiring to our project.
 
 ## [The Genesis Story Understanding Group](http://groups.csail.mit.edu/genesis/)
 
