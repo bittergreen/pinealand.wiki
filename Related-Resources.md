@@ -16,5 +16,5 @@ This section curates a list of projects, laboratories, research papers, etc., su
 
 The paper briefly describes various computational models of human visual attention and their development, as well as related psychophysical findings.
 
-[A multiplicity of color-responsive cortical mechanisms revealed by the dynamics of cVEPs](/color-perception/A%20multiplicity%20of%20color-%20responsive%20cortical%20mechanisms%20revealed%20by%20the%20dynamics%20of%20cVEPs.pdf)
+[A multiplicity of color-responsive cortical mechanisms revealed by the dynamics of cVEPs](color-perception/A%20multiplicity%20of%20color-%20responsive%20cortical%20mechanisms%20revealed%20by%20the%20dynamics%20of%20cVEPs.pdf)
 
