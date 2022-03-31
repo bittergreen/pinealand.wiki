@@ -1,6 +1,8 @@
 This section curates a list of projects, laboratories, study groups .etc that the contributors deem inspiring to our project.
 
-## [The Genesis Story Understanding Group](http://groups.csail.mit.edu/genesis/)
+
+## Organizations
+### [The Genesis Story Understanding Group](http://groups.csail.mit.edu/genesis/)
 
 &nbsp;&nbsp;&nbsp;&nbsp; Founded and formerly led by Patrick Winston(1943-2019), it is now merged with MIT’s Computer Science and Artificial Intelligence Laboratory. The group is originally founded to develop AI systems with human-like intelligence, including the ability to tell, perceive, and comprehend stories, with the founder's vision that such work could help illuminate aspects of human intelligence that scientists don’t yet understand, and it remains the main focus of the lab today to develop computational models of human story competence and directed perception faculties. 
 
