@@ -11,7 +11,7 @@ This section curates a list of projects, laboratories, research papers, etc., su
 &nbsp;&nbsp;&nbsp;&nbsp; For a demonstration of Genesis Group's story-understanding system, visit the [Get Involved](https://groups.csail.mit.edu/genesis/get-involved.html) tab on the lab's home page.
 
 ### Published literature
-[Computational Models of Human Visual Attention and Their Implementations: A Survey](attention/A%20neuro-computational%20model%20of%20visual%20attention%20with%20multiple%20attentional%20control sets.pdf)
+[Computational Models of Human Visual Attention and Their Implementations: A Survey](attention/A%20neuro-computational%20model%20of%20visual%20attention%20with%20multiple%20attentional%20control%20sets.pdf)
 This paper briefly describes various computational models of human visual attention and their development, as well as related psychophysical findings.
 
 [A multiplicity of color-responsive cortical mechanisms revealed by the dynamics of cVEPs](/color-perception/A%20multiplicity%20of%20color-%20responsive%20cortical%20mechanisms%20revealed%20by%20the%20dynamics%20of%20cVEPs.pdf)
